@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<h1>Skip AI Search by Default</h1>
+
+<section>
+  <h2>Google</h2>
+  <label>
+    <input type="checkbox" id="google">
+    <span>Skip prompting Google's AI<small> by forcing the web results view by default. You can still navigate to the All tab to go there anyway, though this re-introduces AI.</small></span>
+  </label>
+  <label>
+    <input type="checkbox" id="googleTools">
+    <span>Attempt to use the All tab as required for calculations, conversions, coin flips and dice rolls<small>e.g.: 12*7, 5 ft to cm, 100 usd to eur, flip a coin, roll a d20. May not always work. Non-English support is not guaranteed. Google's AI may still be prompted and shown.</small></span>
+  </label>
+</section>
+
+<section>
+  <h2>DuckDuckGo</h2>
+  <label>
+    <input type="checkbox" id="ddgNoai">
+    <span>Default to DuckDuckGo's non-AI site<small>noai.duckduckgo.com</small></span>
+  </label>
+</section>
+
+<section>
+  <h2>Bing</h2>
+  <label>
+    <input type="checkbox" id="bing">
+    <span>Suppress Bing AI<small>Adds -ai to each search by default. Exempts searches that include the term AI specifically; allows you to search for AI topics but also allows Bing's AI features through for that search.'</small></span>
+  </label>
+</section>
+
+<script src="defaults.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
